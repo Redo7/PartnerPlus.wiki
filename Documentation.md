@@ -5,7 +5,7 @@
 
 1. Install the widget using either the manual or easy method.
 
-2. Change the current amount to the `Partner Plus progress` amount visible in your dashboard on twitch.
+2. Change the current amount to the `Partner Plus progress` amount visible somewhere in your dashboard on twitch.
 
 # Chat Commands
 
@@ -114,7 +114,7 @@ Turning this on or off will cycle between two title options, `Custom` and `Defau
 
 `Animation Out` - Animation for the disappearing text
 
->[!IMPORTANT]
+>[!CAUTION]
 >It is best to have both the `Animation In` and `Animation Out` to use the same animation set. 
 >
 >Ex. `Fade In - Up` and `Fade Out - Up`. Otherwise the animation may not play
