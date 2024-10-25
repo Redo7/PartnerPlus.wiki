@@ -14,17 +14,17 @@
 >
 >To make it easier for you to adjust some things on the fly you can just type these chat commands in your chat and have the goal reflect these changes.
 
-!goal `set` `number` - Sets the total goal amount to the number you put in
+!goal `set` `number` - Sets the total goal amount to the `number` you put in
 
-!goal `current` `number` - Sets the current goal amount to the number you put in
+!goal `current` `number` - Sets the current goal amount to the `number` you put in
 
-!goal `append` `number` - Adds the number of subs to the current goal
+!goal `append` `number` - Adds the `number` of subs to the current goal
 
 !goal `type` `sub` / `donation` / `cheer` - Changes goal type
 
 !goal `title` `some title here` - Changes goal title
 
-!goal `reset` - sets the goal to 0
+!goal `reset` - sets the goal to `0`
 
 !goal `notice` - displays the Partner Plus info box
 
