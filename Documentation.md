@@ -78,3 +78,24 @@ Turning this on or off will cycle between Custom and Default (the one that says 
 `Goal font size` - Fonts size of the bar counter
 
 `Title font size` - Font size for the custom title on top of the widget
+
+`Goal title` - The title you want the goal to have. Needs to be confirmed with the `Update title` button below.
+
+# Theme
+
+`Theme` - Which color options should the goal use?
+
+- Default - The original, default theme
+
+- Custom - The color options from the fields below
+
+# Animations
+
+`Animation In` - Animation for the appearing text
+
+`Animation Out` - Animation for the disappearing text
+
+>[!IMPORTANT]
+>It is best to have both the `Animation In` and `Animation Out` to use the same animation set. Ex. `Fade In - Up` and `Fade Out - Up`. Otherwise the animation may not play
+
+`Animation duration` - The duration for the animation to take place in ms (milliseconds)
