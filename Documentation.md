@@ -9,6 +9,25 @@
 
 # Chat Commands
 
+>[!TIP]
+>The goal supports `Chat Commands`!
+>
+>To make it easier for you to adjust some things on the fly you can just type these chat commands in your chat and have the goal reflect these changes.
+
+!goal `set` `number` - Sets the total goal amount to the number you put in
+
+!goal `current` `number` - Sets the current goal amount to the number you put in
+
+!goal `append` `number` - Adds the number of subs to the current goal
+
+!goal `type` `sub` / `donation` / `cheer` - Changes goal type
+
+!goal `title` `some title here` - Changes goal title
+
+!goal `reset` - sets the goal to 0
+
+!goal `notice` - displays the Partner Plus info box
+
 # Setup
 
 `Goal layout type` - Switch between 1 of 4 goal layouts
@@ -96,6 +115,8 @@ Turning this on or off will cycle between Custom and Default (the one that says 
 `Animation Out` - Animation for the disappearing text
 
 >[!IMPORTANT]
->It is best to have both the `Animation In` and `Animation Out` to use the same animation set. Ex. `Fade In - Up` and `Fade Out - Up`. Otherwise the animation may not play
+>It is best to have both the `Animation In` and `Animation Out` to use the same animation set. 
+>
+>Ex. `Fade In - Up` and `Fade Out - Up`. Otherwise the animation may not play
 
 `Animation duration` - The duration for the animation to take place in ms (milliseconds)
