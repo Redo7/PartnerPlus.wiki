@@ -115,7 +115,7 @@ Turning this on or off will cycle between two title options, `Custom` and `Defau
 `Animation Out` - Animation for the disappearing text
 
 >[!CAUTION]
->It is best to set the same animation set for both `Animation In` and `Animation Out`. Otherwise the animation may not play.
+>It is best to use the same animation set for both `Animation In` and `Animation Out`. Otherwise the animation may not play.
 >
 >Ex. `Fade In - Up` and `Fade Out - Up`. 
 
