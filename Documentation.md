@@ -33,6 +33,48 @@
 
 # Goal
 
-`` - 
-`` - 
-`` - 
+`Goal type` - Which event should the goal react to? `Subscription` / `Donation` / `Cheers`
+
+`Current amount` - Use this to set the amount the goal is currently at. Ex. `40`/100. Needs to be confirmed with the `Update current amount` button below.
+
+`Goal amount` - Use this to set the goal amount you're trying to achieve. Ex. 40/`100`. Needs to be confirmed with the `Update goal amount` button below.
+
+# Partner Plus
+
+`Partner Plus mode` - Disables `Gifted` and `Prime` subs from counting towards the goal. Will count only subs and resubs, and add points depending on the tier of the subscription.
+
+`Partner Plus level` - Sets the required Plus Points amount for the set level as the goal. `100` for Lv. 1, and `300` for Lv. 2.
+
+Turning this on or off will cycle between Custom and Default (the one that says "Partner Plus" and displays the level) title options. You can set your custom title in the `Fonts & Title` group.
+
+`Display notice every # seconds` - How often should the Partner Plus info box show up? `#` should be an integer representing the amount of seconds it takes between the start of one cycle and the other. The animation lasts for around 8 seconds, it is not recommended to set it lower than that.
+
+#### Set this to `0` in order to fully disable the periodical display of the notice.
+
+# Goal Reset
+
+`Reset goal every` - `Day` / `Week` / `Month` / `Year` / `Decade` / `Century`
+
+`Reset Hour` - What hour should the goal be reset at?
+
+`Reset Hour AM/PM` - Is the hour above `AM` or `PM`?
+
+#### `Reset hour` and `Reset hour AM/PM` are always considered in each of the `Reset goal every` settings.
+
+`Reset Week day` - The day the goal resets at for the `Week` setting
+
+`Reset Day` - The day the goal resets at for the `Month` setting
+
+#### The `Year`, `Decade`, and `Century` options will reset on Jan 1st for each of them, just in a different interval.
+
+`Year` resets every year, `Decade` every year divisible by 10, and `Century` every year divisible by 100. `Century` can also be used as a `Do not reset` setting :^)
+
+# Fonts & Title
+
+`Font name` - Name of the font used for general text on the widget. Has to be available on [Google Fonts](https://fonts.google.com)
+
+`Counter font name` - Name of the font used on the counters. Has to be available on [Google Fonts](https://fonts.google.com)
+
+`Goal font size` - Fonts size of the bar counter
+
+`Title font size` - Font size for the custom title on top of the widget
