@@ -58,11 +58,13 @@
 
 `Goal amount` - Use this to set the goal amount you're trying to achieve. Ex. 40/`100`. Needs to be confirmed with the `Update goal amount` button below.
 
-# Partner Plus
+# Plus Program
 
-`Partner Plus mode` - Disables `Gifted` and `Prime` subs from counting towards the goal. Will count only subs and resubs, and add points depending on the tier of the subscription.
+`Plus Program Mode` - Disables `Gifted` and `Prime` subs from counting towards the goal. Will count only subs and resubs, and add points depending on the tier of the subscription.
 
-`Partner Plus level` - Sets the required Plus Points amount for the set level as the goal. `100` for Lv. 1, and `300` for Lv. 2.
+`Program` - Changes the default title to say either `Affiliate` or `Partner`
+
+`Plus Program Level` - Sets the required Plus Points amount for the set level as the goal. `100` for Lv. 1, and `300` for Lv. 2.
 
 Turning this on or off will cycle between two title options, `Custom` and `Default` (the one that says "Partner Plus" and displays the level). You can set your custom title in the `Fonts & Title` group.
 
