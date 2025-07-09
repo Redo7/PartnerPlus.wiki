@@ -64,7 +64,15 @@
 
 `Program` - Changes the default title to say either `Affiliate` or `Partner`
 
-`Plus Program Level` - Sets the required Plus Points amount for the set level as the goal. `100` for Lv. 1, and `300` for Lv. 2.
+`LATAM Mode` - Uses lower values to reflect the changes twitch made to the plus program for streamers in the LATAM area.
+
+`Plus Program Level` - Sets the required Plus Points amount for the set level as the goal.
+- `100` for Lv. 1
+- `300` for Lv. 2
+
+with `LATAM Mode` enabled:
+- `50` for Lv. 1
+- `200` for Lv. 2
 
 Turning this on or off will cycle between two title options, `Custom` and `Default` (the one that says "Partner Plus" and displays the level). You can set your custom title in the `Fonts & Title` group.
 
