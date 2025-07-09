@@ -62,6 +62,8 @@
 
 `Plus Program Mode` - Disables `Gifted` and `Prime` subs from counting towards the goal. Will count only subs and resubs, and add points depending on the tier of the subscription.
 
+Turning this on or off will cycle between two title options, `Custom` and `Default` (the one that says "Partner Plus" and displays the level). You can set your custom title in the `Fonts & Title` group.
+
 `Program` - Changes the default title to say either `Affiliate` or `Partner`
 
 `LATAM Mode` - Uses lower values to reflect the changes twitch made to the plus program for streamers in the LATAM area.
@@ -73,8 +75,6 @@
 with `LATAM Mode` enabled:
 - `50` for Lv. 1
 - `200` for Lv. 2
-
-Turning this on or off will cycle between two title options, `Custom` and `Default` (the one that says "Partner Plus" and displays the level). You can set your custom title in the `Fonts & Title` group.
 
 `Display notice every # seconds` - How often should the Partner Plus info box show up? `#` should be an integer representing the amount of seconds it takes between the start of one cycle and the other. The animation lasts for around 8 seconds, it is not recommended to set it lower than that.
 
